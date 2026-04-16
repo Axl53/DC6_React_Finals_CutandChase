@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-slate-50 text-slate-900;
+    }
+
+    input,
+    select,
+    textarea {
+        @apply focus:border-blue-500 focus:ring-blue-500;
+    }
+}
+
+@layer components {
+    .panel {
+        @apply rounded-[2rem] border border-slate-200 bg-white shadow-sm;
+    }
+}
